@@ -15,7 +15,7 @@ Faible (bureau) / Moyen (ex. tissage) / Élevé (ex. production de volailles)
 - gérant de petite entreprise (effectif < 20), qui qui n'a pas ou pas encore accès à son compte AT/MP sur net-entreprises (l'activation, à l'initiative du dirigeant, prend 15 jours). 
 
 Il n'a donc pas accès à son taux de cotisation, qui est pourtant accessible en connaissant le code risque de l'établissement, listés dans le [Barème des taux collectifs 2015](Barème des taux collectifs 2015). 
-Dans une deuxième version de l'interface, nous pourrions le guider vers ce taux. Comme expliqué dans l'image en en bas, le code NAF nous permet de limiter le choix dans une liste de codes risque.  
+Dans une deuxième version de l'interface, nous pourrions le guider vers ce taux. Comme expliqué dans l'image en en bas, le code NAF nous permet de limiter le choix dans une liste de codes risque. Nous aurions accès au code NAF grâce au SIRET et API entreprises. 
 
 - dans les autres cas, le plus simple est de *demander directement le taux de cotisation*, avec un lien vers net-entreprises.fr.
 Cela correspond au dirigeant de petite entreprise qui a accès à son taux, ainsi que des entreprises >= 20 employés pour lesquelles il est plus simple de demander le taux de cotisation que les variables intermédiaires que sont le code risque *et* le taux individuel d'établissement.  
