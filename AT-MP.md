@@ -20,5 +20,7 @@ Dans une deuxième version de l'interface, nous pourrions le guider vers ce taux
 - dans les autres cas, le plus simple est de *demander directement le taux de cotisation*, avec un lien vers net-entreprises.fr.
 Cela correspond au dirigeant de petite entreprise qui a accès à son taux, ainsi que des entreprises >= 20 employés pour lesquelles il est plus simple de demander le taux de cotisation que les variables intermédiaires que sont le code risque *et* le taux individuel d'établissement.  
 
-[Maquette](https://precursorapp.com/document/AT-MP-1-17592202330515) du formulaire. 
+[Maquette](https://precursorapp.com/document/AT-MP-1-17592202330515) du formulaire.
+
+------------------
 ![](https://cloud.githubusercontent.com/assets/1177762/11441616/32704c54-950e-11e5-9bb0-334cd9527ea9.png)
