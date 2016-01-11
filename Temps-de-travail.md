@@ -1,3 +1,10 @@
+# Généralités
+
+> Fixée à **35 heures hebdomadaires** pour toutes les entreprises quel que soit leur effectif, la **durée légale du travail** effectif est une durée de référence, un seuil à partir duquel sont calculées les heures supplémentaires. Il ne s’agit ni d’une durée minimale (les salariés peuvent être employés à temps partiel), ni d’un maximum : des heures supplémentaires peuvent être accomplies dans le respect des durées maximales au-delà desquelles aucun travail ne peut être demandé.
+
+Dans certains secteurs cependant, cette durée (dite d'équivalence) est de 38h. 
+
+
 > Trois types de conventions de forfait sont prévus par le code du travail : la convention de forfait en heures sur une semaine ou sur un mois, la convention de forfait annuel en heures et la convention de forfait annuel en jours.
 
 Seul le premier type, forfait heure sur base hebdomadaire ou mensuelle, ne nécessite pas d'accord collectif. 
@@ -27,4 +34,17 @@ Seul le premier type, forfait heure sur base hebdomadaire ou mensuelle, ne néce
 > Près d'un cadre sur deux est au forfait jour, et seulement 3% des non-cadres le sont. 
 
 
+## Le temps partiel 
 
+> La durée du travail à temps partiel s’apprécie **dans le cadre de la semaine ou du mois** (par exemple, un contrat de travail peut prévoir un horaire de 30 heures par semaine ou 130 heures par mois). Elle peut également s’apprécier sur l’année, dans le cadre d’un temps partiel aménagé sur tout ou partie de l’année mis en place dans le cadre fixé par la loi du 20 août 2008 (voir précisions ci-dessous), d’une réduction du temps de travail pour raisons familiales) ou du temps partiel modulé (dispositif prévu par l’article L. 3123-25 du Code du travail, abrogé par la loi du 20 août 2008 citée en référence ; les accords conclus en application de cet article, dans sa rédaction antérieure à la publication de ladite loi, restent toutefois en vigueur)
+
+[source : travail-emploi.gouv.fr | Le Temps Partiel](http://travail-emploi.gouv.fr/droit-du-travail/temps-de-travail-et-conges/temps-de-travail/article/le-travail-a-temps-partiel)
+
+> La durée de travail du salarié à temps partiel est fixée à 24 heures par semaine (ou durée équivalente sur une autre période que la semaine). Cependant, une dérogation légale ou conventionnelle peut ouvrir droit à une durée de travail inférieure. Le contrat de travail fixe l'organisation du travail à temps partiel.
+
+C'est la durée minimale, avec des dérogations, par exemple la demande du salarié, le cas d'un contrat de remplacement, ou par convention ou accord de branche. 
+
+#### Organisation du travail 
+
+> Le contrat de travail du salarié à temps partiel précise la répartition des horaires de travail du salarié. Cette répartition peut être prévue sur une base hebdomadaire ou mensuelle, ou sur tout ou partie de l'année.
+[source: Service-public.fr](https://www.service-public.fr/particuliers/vosdroits/F32428)
