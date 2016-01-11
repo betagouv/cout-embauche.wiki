@@ -4,3 +4,5 @@ La question cependant est la suivante : faut-il demander le salaire équivalent 
 
 Possibilité de choisir sur un curseur : 1/2, 4/5... ?
 Forfait jour ?
+
+*travail en cours*
