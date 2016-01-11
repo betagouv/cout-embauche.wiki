@@ -2,6 +2,11 @@
 
 > Fixée à **35 heures hebdomadaires** pour toutes les entreprises quel que soit leur effectif, la **durée légale du travail** effectif est une durée de référence, un seuil à partir duquel sont calculées les heures supplémentaires. Il ne s’agit ni d’une durée minimale (les salariés peuvent être employés à temps partiel), ni d’un maximum : des heures supplémentaires peuvent être accomplies dans le respect des durées maximales au-delà desquelles aucun travail ne peut être demandé.
 
+- durée légale hebdomadaire (35 heures),
+- durée légale mensuelle (151,67 heures),
+- durée légale annuelle (1 607 heures).
+
+
 Dans certains secteurs cependant, cette durée (dite d'équivalence) est de 38h. 
 
 
@@ -46,5 +51,37 @@ C'est la durée minimale, avec des dérogations, par exemple la demande du salar
 
 #### Organisation du travail 
 
-> Le contrat de travail du salarié à temps partiel précise la répartition des horaires de travail du salarié. Cette répartition peut être prévue sur une base hebdomadaire ou mensuelle, ou sur tout ou partie de l'année.
+> Le contrat de travail du salarié à temps partiel précise la répartition des horaires de travail du salarié. Cette répartition peut être prévue sur une base hebdomadaire ou mensuelle, ou sur tout ou partie de l'année. Dans ce dernier cas, l'organisation et un certain nombre de conditions sont prévus par accord ou convention. 
+
+> La répartition hebdomadaire permet au salarié de travailler un nombre d'heures différent chaque jour de la semaine, à la condition que cette organisation se répète d'une semaine sur l'autre.
+
+>La répartition mensuelle permet au salarié de travailler un nombre d'heures différent chaque semaine du mois, à la condition que cette organisation se répète d'un mois sur l'autre.
+
+Autre possibilité : le temps partiel modulé, permet de faire varier la durée hebdomadaire ou mensuelle. Mais respect d'une moyenne sur l'année et delta < 1/3 durée. Et ce temps partiel modulé est déprécié, sauf accords et conventions historiques. 
 [source: Service-public.fr](https://www.service-public.fr/particuliers/vosdroits/F32428)
+
+
+> La rémunération du salarié à temps partiel est proportionnelle à celle du salarié qui, à qualification égale, occupe à temps complet un emploi équivalent dans l'établissement ou l'entreprise.
+
+> L'ancienneté du salarié à temps partiel est décomptée comme s'il avait travaillé à temps plein. Les périodes non travaillées sont prises en compte en totalité. (important notamment pour les jours de congés supplémentaires, primes et indemnités). Il bénéficie en outre des congés normaux.
+
+[source : Service public](https://www.service-public.fr/particuliers/vosdroits/F876)
+
+#### Mentions obligatoires du contrat
+
+Le contrat de travail doit préciser toutes les mentions suivantes :
+
+- qualification du salarié,
+- éléments de la rémunération,
+- **durée de travail hebdomadaire ou mensuelle prévue**,
+- **répartition de la durée du travail entre les jours de la semaine ou les semaines du mois**,
+- limites de l'utilisation des heures complémentaires,
+- modalités de communication par écrit au salarié des horaires de travail pour chaque journée travaillée,
+- cas dans lesquels la répartition de la durée du travail peut être modifiée et nature de cette modification.
+
+Par exception, il n'est pas nécessaire de mentionner la répartition de la durée du travail dans les cas suivants :
+
+- si le salarié travaille dans une association ou une entreprise d'aide à domicile,
+- ou si la répartition de la durée du travail est établie sur une période supérieure à la semaine et au plus égale à l'année.
+
+[source : Service-public.fr](https://www.service-public.fr/particuliers/vosdroits/F1915)
