@@ -11,13 +11,16 @@ Ces modifications ne devraient pas impacter l'interface, seulement fiabiliser le
 Nous envisageons d'ajouter au simulateur les saisies suivantes, permettant des calculs plus pratiques ou précis du coût d'embauche. 
 
 - Permettre le calcul d'un **temps partiel**
+
 Il est actuellement peu probable qu'un utilisateur utilise le simulateur pour un emploi en temps partiel, en l'absence d'incitation. Certains résultats de cotisations ou d'aides peuvent être aberrants si cet usage survient. 
 *Cette évolution ajoutera un champ ou deux au bloc de texte-formulaire.*
 
 - Permettre le choix du **CDD**
+
 Ce choix apporte des coûts en plus par rapport au CDI, que nous devons inclure. Dans un premier temps, le champ de saisie `salarié` aura simplement un choix en plus, *l'interface ne sera donc pas modifiée*. Dans un deuxième temps, d'autres paramètres devront être capturés dans l'interface secondaire (voir plus bas). 
 
 - Permettre le calcul du coût en partant du **salaire net** à verser au nouvel employé. 
+
 Cet élément demande un travail technique potentiellement long. *Il ne devrait pas modifier l'interface. *
 
 
