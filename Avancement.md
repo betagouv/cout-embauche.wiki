@@ -21,10 +21,10 @@ Ce choix apporte des coûts en plus par rapport au CDI, que nous devons inclure.
 
 - Permettre le calcul du coût en partant du **salaire net** à verser au nouvel employé. 
 
-Cet élément demande un travail technique potentiellement long. *Il ne devrait pas modifier l'interface. *
+Cet élément demande un travail technique potentiellement long. *Il ne devrait pas modifier l'interface*.
 
 
-L'ensemble de ces éléments, ainsi qu'un certain nombre d'autres améliorations, mèneront à la version 1.0 du simulateur (voir (bientôt) l'ensemble de l'étape `v1.0`)
+> L'ensemble de ces éléments, ainsi qu'un certain nombre d'autres améliorations, mèneront à la version 1.0 du simulateur (voir (bientôt) l'ensemble de l'étape `v1.0`)
 
 # Interface d'affinage
 
@@ -36,5 +36,5 @@ Le calcul de l'AT/MP (qui peut énormément impacter le coût d'embauche), le ch
 
 Point important : *il sera toujours possible d'utiliser le module dans son étendue actuelle* (bloc de texte-saisies primaires seulement), sans intégrer le bloc de saisie secondaire. 
 
-Ceci est l'étape principale vers une version 2, modulaire, du simulateur. 
+> Ceci est l'étape principale vers une version 2, modulaire, du simulateur. 
 
