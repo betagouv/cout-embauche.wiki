@@ -24,3 +24,6 @@ Le gouvernement prévoit le 7 octobre :
 
 D'après ce [lien](http://www.netpme.fr/info-conseil-1/gestion-entreprise/gestion-quotidienne/gestion-paie/actualite/114381-paie-ce-qui-change-au-1er-janvier-2016), 
 > Or les parlementaires se sont opposés à cette suppression
+
+**ATTENTION**
+Ces éxonérations ne peuvent être cumulées avec la réduction générale (Fillon) !
