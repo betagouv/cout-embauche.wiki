@@ -85,3 +85,10 @@ Par exception, il n'est pas nécessaire de mentionner la répartition de la dur�
 - ou si la répartition de la durée du travail est établie sur une période supérieure à la semaine et au plus égale à l'année.
 
 [source : Service-public.fr](https://www.service-public.fr/particuliers/vosdroits/F1915)
+
+
+#### Cadre à temps partiel 
+
+> Dans le cas d'un cadre au forfait qui entend travailler moins, on ne parle pas de temps partiel, mais de « forfait réduit ». En effet, les **conventions de forfait jours** prévoient souvent 217 jours de travail dans l’année. Et il est possible d’envisager un nombre de jours inférieur.
+
+[source](http://www.moncontratdetravail.fr/les-contrats-de-travail/detail/article/le-contrat-a-temps-partiel-1.html)
