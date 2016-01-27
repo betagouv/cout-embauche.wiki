@@ -1,1 +1,1 @@
-Welcome to the cout-embauche wiki!
+Ce wiki contient un certain nombre de développements sur des points précis relatifs au simulateur de coût d'embauche.  
