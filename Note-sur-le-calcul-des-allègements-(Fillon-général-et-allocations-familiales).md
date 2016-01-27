@@ -4,5 +4,6 @@ Dans le cadre du simulateur de coût d'embauche, qui est actuellement utilisé p
  
 C'est pourquoi nous utilisons dans le simulateur d'embauche le paramètre `allegement_fillon_mode_recouvrement` à la valeur `anticipe_regularisation_fin_de_periode`, ce qui demande au calculateur de calculer la valeur de l'allègement en fonction du salaire du mois pour chaque mois (la valeur par défaut étant le calcul progressif, qui donne moins de surprises à l'employeur sur une année complète). 
 
-
 Idem pour l'allègement de cotisations d'allocations familiales, qui se calcule de la même manière. 
+
+Pour ce qui est du calcul en décembre, la régularisation de fin d'année peut poser problème, des tests sont nécessaires. Pour décembre 2015, la décision a été prise de fixer la simulation à novembre 2015 pour éviter des problèmes. De toute façon, la plupart des évolutions des règles et paramètres de calcul sont publiées en fin décembre, la simulation ne devrait donc pas être différente de novembre.  
