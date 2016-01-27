@@ -6,4 +6,4 @@ C'est pourquoi nous utilisons dans le simulateur d'embauche le paramètre `alleg
 
 Idem pour l'allègement de cotisations d'allocations familiales, qui se calcule de la même manière. 
 
-Pour ce qui est du calcul en décembre, la régularisation de fin d'année peut poser problème, des tests sont nécessaires. Pour décembre 2015, la décision a été prise de fixer la simulation à novembre 2015 pour éviter des problèmes. De toute façon, la plupart des évolutions des règles et paramètres de calcul sont publiées en fin décembre, la simulation ne devrait donc pas être différente de novembre.  
+Pour ce qui est du calcul sur le mois de décembre, la régularisation de fin d'année peut poser problème, des tests sont nécessaires. Pour décembre 2015, la décision a été prise de fixer la simulation à novembre 2015 pour éviter des problèmes. De toute façon, la plupart des évolutions des règles et paramètres de calcul sont publiées en fin décembre, la simulation ne devrait donc pas être différente de novembre.  
