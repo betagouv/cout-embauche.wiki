@@ -13,6 +13,8 @@ Seulement dans le cas d'un contrat de travail écrit spécifiant la durée infé
 [source URSSAF](https://www.urssaf.fr/portail/home/employeur/calculer-les-cotisations/la-base-de-calcul/lassiette-maximale/salarie-a-temps-partiel.html)
 [source : les lignes impactées](http://www.svp.com/article/temps-partiel-proratisez-le-plafond-payez-moins-de-cotisations-100005701)
 
+- les lignes de retraite (AGIRC, ARRCO, GMP)
+
 ## Les aides
 
 Les aides sont souvent conditionnées à un salaire limite. C'est le cas de 
