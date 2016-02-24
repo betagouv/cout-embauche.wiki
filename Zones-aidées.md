@@ -3,19 +3,44 @@
 https://www.service-public.fr/professionnels-entreprises/vosdroits/F31149 
 (plein de conditions : CA, capital, salariés long-terme...)
 
-## ZRR 
-
-### Exonération d'impôts sur les bénéfices + fonciers
-https://www.service-public.fr/professionnels-entreprises/vosdroits/F31139
-(conditions plus simples)
+## ZRR (revitalisation rurale)
 
 ### Exonérations de cotisations sociales 
-https://www.service-public.fr/professionnels-entreprises/vosdroits/F31048
+[source service-public](https://www.service-public.fr/professionnels-entreprises/vosdroits/F31048)
+
+> L'entreprise installée en ZRR peut bénéficier d'une exonération de charges patronales pendant 12 mois.
+
+>L'exonération porte sur :
+
+> - les assurances sociales (maladie-maternité, invalidité, décès, assurance vieillesse),
+> - les allocations familiales.
+
+etc.
+
 Important : 
 > jusqu'au 23 février 2014, ce dispositif d'exonération concernait aussi les embauches en zone de redynamisation urbaine (ZRU). Les ZRU sont supprimées à partir du 1er janvier 2015.
 [Article sur la suppression](https://www.service-public.fr/professionnels-entreprises/actualites/007002)
 
-*Sauf que*, les BER, ZRR et ZRD [devraient être supprimées](http://www.gerantdesarl.com/2510_fin-des-reductions-de-charges-sociales-dans-les-ber-les-zrr-et-les-zrd) par le PLFSS 2016. 
+## BER (bassin d'emploi à redynamiser)
+[source service-public](https://www.service-public.fr/professionnels-entreprises/vosdroits/F31154)
+
+Conditions complexes. 
+> L'exonération porte sur les cotisations d'assurances sociales et d'allocations familiales, le FNAL, le versement transport.
+
+## ZRD (restructuration de la défense)
+[source service-public](https://www.service-public.fr/professionnels-entreprises/vosdroits/F31177)
+
+> Les entreprises, quel que soit leur régime d'imposition (micro-entreprise, réel normal ou simplifié), qui créent une activité dans une ZRD peuvent bénéficier d'aides fiscales et sociales :
+[...]
+>L'exonération des cotisations patronales (assurances maladie-maternité, invalidité-décès, vieillesse de base et allocations familiales) est totale pour les rémunérations brutes mensuelles inférieures à 2 053,26 € (correspondant à 1,4 Smic).
+
+>Elle diminue ensuite de manière linéaire et devient nulle pour les rémunérations brutes mensuelles égales à 3 519,88 € (soit 2,4 Smic).
+
+>Les 3 premières années, l'exonération est à taux plein (à 100 %) ; la 4e année, elle est réduite d'1/3, et la 5e année de 2/3.
+
+>Elle est accordée pendant 5 ans à partir de l'implantation ou de la création de l'entreprise dans la ZRD (si l'embauche intervient après la date d'implantation ou de création, l'application de l'exonération n'est pas reportée d'autant).
+
+Les BER, ZRR et ZRD [devraient être supprimées](http://www.gerantdesarl.com/2510_fin-des-reductions-de-charges-sociales-dans-les-ber-les-zrr-et-les-zrd) par le PLFSS 2016. 
 
 Le gouvernement prévoit le 7 octobre : 
 > Article 10 : Suppression progressive des exonérations de cotisations patronales applicables aux bassins d'emploi à redynamiser (BER), aux zones de restructuration de la défense (ZRD) et aux zones de revitalisation rurale (ZRR).
