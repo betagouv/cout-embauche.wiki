@@ -23,6 +23,7 @@ Important :
 
 **données**
 Liste des communes avec code postal sur [legifrance](https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=FC379A123AA8B2A5848BEA2589C1FA8A.tpdjo07v_1?idSectionTA=LEGISCTA000029324568&cidTexte=JORFTEXT000029314044&dateTexte=20140801#LEGISCTA000029324568)
+[Liste complémentaire](https://www.legifrance.gouv.fr/affichTexteArticle.do;jsessionid=528242FE70A12AC25AF595F20C3BC812.tpdila13v_1?cidTexte=JORFTEXT000027692050&idArticle=LEGIARTI000029328987&dateTexte=20160225&categorieLien=id#LEGIARTI000029328987)
 
 Accessible aussi sur : http://carto.observatoire-des-territoires.gouv.fr/#l=fr;i=typo_zrr.zonage_zrr;v=map1
 
