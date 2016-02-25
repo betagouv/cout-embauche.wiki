@@ -21,6 +21,10 @@ Important :
 > jusqu'au 23 février 2014, ce dispositif d'exonération concernait aussi les embauches en zone de redynamisation urbaine (ZRU). Les ZRU sont supprimées à partir du 1er janvier 2015.
 [Article sur la suppression](https://www.service-public.fr/professionnels-entreprises/actualites/007002)
 
+**données**
+Liste des communes avec code postal sur [legifrance](https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=FC379A123AA8B2A5848BEA2589C1FA8A.tpdjo07v_1?idSectionTA=LEGISCTA000029324568&cidTexte=JORFTEXT000029314044&dateTexte=20140801#LEGISCTA000029324568)
+
+Accessible sur  aussi.
 ## BER (bassin d'emploi à redynamiser)
 [source service-public](https://www.service-public.fr/professionnels-entreprises/vosdroits/F31154)
 
