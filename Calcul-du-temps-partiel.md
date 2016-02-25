@@ -21,7 +21,7 @@ D'autres non :
 - AGS
 - les cotisations d'assurance vieillesse (patronales et salariales). Peut aussi être payée comme un temps plein à l'initiative du salarié.
 - FNAL - effectif < 20
-- retraite complémentaire (patronale et salariale) : AGFF, AGIRC, ARRCO, GMP, APEC, CET
+- retraite complémentaire (patronale et salariale) : AGFF, AGIRC, ARRCO, APEC, CET
 - les cotisations chômage
 - Prévoyance obligatoire cadre
 
@@ -30,6 +30,12 @@ Seulement dans le cas d'un contrat de travail écrit spécifiant la durée infé
 
 [source URSSAF](https://www.urssaf.fr/portail/home/employeur/calculer-les-cotisations/la-base-de-calcul/lassiette-maximale/salarie-a-temps-partiel.html)
 [source : les lignes impactées](http://www.svp.com/article/temps-partiel-proratisez-le-plafond-payez-moins-de-cotisations-100005701)
+
+#### Cotisations forfaitaires
+- AGIRC GMP. Calcul : http://e-paye.com/faq/la-retraite-et-prevoyance-comment-calculer-la-gmp
+
+
+A proratiser. 
 
 #### Les aides
 
