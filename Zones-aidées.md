@@ -24,12 +24,18 @@ Important :
 **données**
 Liste des communes avec code postal sur [legifrance](https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=FC379A123AA8B2A5848BEA2589C1FA8A.tpdjo07v_1?idSectionTA=LEGISCTA000029324568&cidTexte=JORFTEXT000029314044&dateTexte=20140801#LEGISCTA000029324568)
 
-Accessible sur  aussi.
+Accessible aussi sur : http://carto.observatoire-des-territoires.gouv.fr/#l=fr;i=typo_zrr.zonage_zrr;v=map1
+
+
+
 ## BER (bassin d'emploi à redynamiser)
 [source service-public](https://www.service-public.fr/professionnels-entreprises/vosdroits/F31154)
 
 Conditions complexes. 
 > L'exonération porte sur les cotisations d'assurances sociales et d'allocations familiales, le FNAL, le versement transport.
+
+**données**
+https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000465967
 
 ## ZRD (restructuration de la défense)
 [source service-public](https://www.service-public.fr/professionnels-entreprises/vosdroits/F31177)
@@ -43,6 +49,11 @@ Conditions complexes.
 >Les 3 premières années, l'exonération est à taux plein (à 100 %) ; la 4e année, elle est réduite d'1/3, et la 5e année de 2/3.
 
 >Elle est accordée pendant 5 ans à partir de l'implantation ou de la création de l'entreprise dans la ZRD (si l'embauche intervient après la date d'implantation ou de création, l'application de l'exonération n'est pas reportée d'autant).
+
+
+**données**
+https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000032036947&categorieLien=id
+
 
 Les BER, ZRR et ZRD [devraient être supprimées](http://www.gerantdesarl.com/2510_fin-des-reductions-de-charges-sociales-dans-les-ber-les-zrr-et-les-zrd) par le PLFSS 2016. 
 
