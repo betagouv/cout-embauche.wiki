@@ -20,13 +20,25 @@ Seulement dans le cas d'un contrat de travail écrit spécifiant la durée infé
 
 Les aides sont souvent conditionnées à un salaire limite. C'est le cas de 
 - Allègement général : 1.6 x SMIC
+
 Proratisation du SMIC dans la formule
 
 - Allègement cotisations allocs. famille : 1.6 puis 3.5 x SMIC en avril
+
 éxonération de % base
+
 - CICE : 2.5 x SMIC (exclusion totale si supérieur)
 
+éxonération de % base
 
 - La prime 1er salarié n'est pas limitée
+
+Montant proratisé
+
 - Prime PME : 1.3 x SMIC
+
+Montant proratisé
+
 - JEI : x fois le SMIC
+
+éxonération de % base
