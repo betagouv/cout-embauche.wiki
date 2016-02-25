@@ -1,12 +1,29 @@
-Certaines lignes sont de simples multiplications du salaire par un taux, et sont donc toutes prêtes à passer au temps partiel. D'autres non : 
+Certaines lignes sont de simples multiplications du salaire par un taux (déplafonnées), et sont donc toutes prêtes à passer au temps partiel. 
+
+- cotisation d'allocations familiales
+- maladie - maternité - invalidité - décès
+- Contribution solidarité autonomie
+- Formation professionnelle
+- Participation à l'effort de construction
+- Taxe d'apprentissage
+- Fonds national d'aide au logement - effectif >= 20
+- Financement des organisations syndicales
+- Versement transport
+- Taxe sur les salaires
+- AT/MP
+- Contribution supplémentaire à l'apprentissage
+- CRDS / CSG
+
+D'autres non : 
 
 #### Lignes URSSAF impactées par une proratisation du plafond :
 
 - AGS
 - les cotisations d'assurance vieillesse (patronales et salariales). Peut aussi être payée comme un temps plein à l'initiative du salarié.
-- FNAL plafonnée
-- retraite complémentaire (patronale et salariale) : AGFF, AGIRC, ARRCO, GMP, APEC
+- FNAL - effectif < 20
+- retraite complémentaire (patronale et salariale) : AGFF, AGIRC, ARRCO, GMP, APEC, CET
 - les cotisations chômage
+- Prévoyance obligatoire cadre
 
 
 Seulement dans le cas d'un contrat de travail écrit spécifiant la durée inférieure au temps de travail légal / conventionnel / entreprise / établissement.
