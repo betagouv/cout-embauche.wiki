@@ -9,3 +9,7 @@ Ces fichiers exploitables ainsi que les scripts permettant de les compiler (en p
 
 3) Ajouter à l'API un second *endpoint* similaire à celui utilisé par la démonstration http://apicarto.coremaps.com/paie-carto, permettant de récupérer les zones en geoJSON incluses dans un rectangle géographique, permettant l’exploration ludique des zones sur une carte. 
 Il faut pour cette étape, disposer d'un accès aux géométries des communes françaises, et donc grâce à 1) au géométries des zones aidées, et de lancer une requête d'intersection du rectangle d'entrée avec ces zones.
+
+Ressources : 
+- https://github.com/sgmap/apicarto-zoneville (semble correspondre à l'API des zones anciennement hébergé sur *coremaps.com*)
+- https://github.com/sgmap/paie-carto/ (la démonstration simulateur d'embauche - API zones)
