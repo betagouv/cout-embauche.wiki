@@ -1,5 +1,3 @@
-
-
 Spécificités trouvées pour CDD :
 
 *     prime de précarité 10%
