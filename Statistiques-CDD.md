@@ -2,6 +2,12 @@
 - [2014] L’évolution des formes d’emploi 
 http://www.coe.gouv.fr/Detail-Publication.html?id_article=1175
 
+> p.38 Au total, les entreprises des secteurs concernés par les CDD « d’usage » sont à
+l’origine d’au moins 57 % des déclarations d’embauche en CDD de moins d’un
+mois en 2010, alors même qu’elles ne représentent que 12 % de l’emploi total.
+
+
+
 - [2007] `Motifs d’utilisation des CDD d’après l’enquête Acemo flexibilité` (source : Analyser la relation entre CDD et cdi : emboîtement et durée des contrats" par Matthieu Bunel)
 
 ![selection_072](https://cloud.githubusercontent.com/assets/1177762/13751710/ab4b61a2-ea0b-11e5-998e-b710f1f0ba6e.png)
