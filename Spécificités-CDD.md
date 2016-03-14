@@ -1,3 +1,5 @@
+[PAGE A NETTOYER]
+
 Spécificités trouvées pour CDD :
 
 *     prime de précarité 10%
@@ -63,3 +65,11 @@ Concernant la contribution CIF CDD c'est plus simple : 1% des rémunérations ve
 Voir #59
 
 Autre point à adresser : l'indemnité compensatrice de congés payés...
+
+#### Qu’est-ce que l’indemnité compensatrice de congés payés ?
+
+Elle est due quelle que soit la durée du contrat, dès lors que les congés n’ont pu être pris avant la fin du contrat.
+
+Versée au terme du contrat, l’indemnité compensatrice est au moins égale à 10 % de la rémunération brute perçue pendant toute la durée du contrat, y compris l’indemnité de fin de contrat.
+
+[source](http://travail-emploi.gouv.fr/droit-du-travail/remuneration-et-participation-financiere/remuneration/article/la-remuneration-du-salarie-en-contrat-a-duree-determinee)
