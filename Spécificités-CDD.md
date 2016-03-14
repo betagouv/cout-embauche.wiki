@@ -63,6 +63,7 @@ Elle est soumise aux cotisations au même titre que les autres composantes de la
 
 Concernant la contribution CIF CDD c'est plus simple : 1% des rémunérations versées aux salariés en CDD, et ce quelle que soit la taille de l'entreprise
 Voir #59
+Mais il y a aussi beaucoup d'exceptions : https://www.easycdd.com/Mieux-gerer-CDD-et-interim/La-protection-des-salaries-en-CDD/Le-financement-des-formations/Contribution-1-CIF-CDD
 
 Autre point à adresser : l'indemnité compensatrice de congés payés...
 
