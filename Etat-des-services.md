@@ -1,9 +1,9 @@
 Pour faire tourner le simulateur de coût d'embauche, nous avons : 
 
 ### En résumé
-Site de présentation : http://embauche.sgmap.fr
-Le js du module à intégrer : https://github.com/laem/static-server-hook
-Le moteur de calcul : https://openfisca-embauche.sgmap.fr
+- Site de présentation : http://embauche.sgmap.fr
+- Le js du module à intégrer : https://github.com/laem/static-server-hook
+- Le moteur de calcul : https://openfisca-embauche.sgmap.fr
 
 ### En détail
 
