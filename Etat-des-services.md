@@ -1,5 +1,12 @@
 Pour faire tourner le simulateur de coût d'embauche, nous avons : 
 
+### En résumé
+Site de présentation : http://embauche.sgmap.fr
+Le js du module à intégrer : https://github.com/laem/static-server-hook
+Le moteur de calcul : https://openfisca-embauche.sgmap.fr
+
+### En détail
+
 - le site de présentation générale, d'intégration du module Web : `http://embauche.sgmap.fr`. C'est une redirection nginx de embauche.sgmap.fr vers le gh-pages de [paie-www](https://github.com/sgmap/paie-www)
 
 - Une page d'introduction à l'[API cotisations sociales](http://embauche.sgmap.fr/api-cotisations-sociales.html).
