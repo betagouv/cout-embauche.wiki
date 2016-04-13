@@ -1,5 +1,8 @@
 Les taux : https://www.cramif.fr/tarification-AT-MP/calcul-cotisations-AT-MP-bareme-taux-collectifs-bareme-couts-moyens.asp
 
+**MAJ janvier 2016**
+> Le nombre de codes risque est passé de 399 en 2015 à 276 au 1er janvier 2016. [source](http://www.risquesprofessionnels.ameli.fr/missions/la-tarification.html)
+
 La cotisation Accident de travail / Maladie professionnelle est obligatoire et peut représenter des montants importants pour certains secteurs, en moyenne 3% et 1.1% pour le taux faible "bureau". 
 
 Son calcul, dont le mode dépend de l'effectif de l'entreprise, est compliqué, mais bien expliqué sur cette [page](http://www.ameli.fr/employeurs/vos-cotisations/le-calcul-des-taux/les-differents-modes-de-tarification_rhone.php).
