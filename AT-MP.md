@@ -1,4 +1,5 @@
-Les taux : 
+# Les taux collectifs 
+ 
 - [pdf] https://www.cramif.fr/tarification-AT-MP/calcul-cotisations-AT-MP-bareme-taux-collectifs-bareme-couts-moyens.asp
 - [html] https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000031665215
 
