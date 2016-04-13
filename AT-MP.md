@@ -1,7 +1,19 @@
-Les taux : https://www.cramif.fr/tarification-AT-MP/calcul-cotisations-AT-MP-bareme-taux-collectifs-bareme-couts-moyens.asp
+Les taux : 
+- [pdf] https://www.cramif.fr/tarification-AT-MP/calcul-cotisations-AT-MP-bareme-taux-collectifs-bareme-couts-moyens.asp
+- [html] https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000031665215
+
+Dépôt plus exploitable : 
+
+Attention ! Il manque des notes. 
+Attention ! 
+> Pour les activités professionnelles visées par l'arrêté du 6 décembre 1995 susvisé relatif à l'application du I de l'article D. 242-6-14 du code de la sécurité sociale, le taux net de cotisation figurant dans les tarifs annexés au présent arrêté est suivi des lettres TC.
+
 
 **MAJ janvier 2016**
 > Le nombre de codes risque est passé de 399 en 2015 à 276 au 1er janvier 2016. [source](http://www.risquesprofessionnels.ameli.fr/missions/la-tarification.html)
+
+
+# AT / MP
 
 La cotisation Accident de travail / Maladie professionnelle est obligatoire et peut représenter des montants importants pour certains secteurs, en moyenne 3% et 1.1% pour le taux faible "bureau". 
 
