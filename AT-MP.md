@@ -1,9 +1,9 @@
-# Les taux collectifs 
+# Les données dex taux collectifs 
  
 - [pdf] https://www.cramif.fr/tarification-AT-MP/calcul-cotisations-AT-MP-bareme-taux-collectifs-bareme-couts-moyens.asp
 - [html] https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000031665215
 
-Dépôt plus exploitable : https://github.com/laem/taux-collectifs-cotisation-atmp
+**Dépôt de données plus exploitable** : https://github.com/laem/taux-collectifs-cotisation-atmp
 
 Attention ! Il manque des notes. 
 Attention ! 
