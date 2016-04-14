@@ -21,9 +21,9 @@ n'impacte pas sa fiche de paie[^2].
 Références
 ----------
 
-</references>
+<references/>
 <Category:Cotisation>
 
-[^1]: <http://www.apce.com/pid1674/majoritaire-minoritaire.html?pid=1674>
+[^1]: [APCE](http://www.apce.com/pid1674/majoritaire-minoritaire.html?pid=1674)
 
-[^2]: [http://www.gsc.asso.fr/travailleurs-non-salariés](http://www.gsc.asso.fr/travailleurs-non-salariés)
+[^2]: [GSC](http://www.gsc.asso.fr/travailleurs-non-salariés)
