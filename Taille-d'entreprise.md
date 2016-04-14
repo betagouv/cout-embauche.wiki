@@ -42,7 +42,6 @@ Ne faut-il donc pas compter les deux séparément ?
 
 Ne faut-il donc pas compter séparément les télétravailleurs ?
 
-<Category:Paie>
 [Category:Caractéristique](Category:Caractéristique "wikilink")
 
 [^1]: [Règles de décompte des salariés (Ministère du
