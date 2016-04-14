@@ -14,6 +14,42 @@ Pourcentage.
 Mode de calcul
 --------------
 
+### Employeurs concernés
+
+Sont redevables de la PEEC :
+
+-   les employeurs d'au moins 20 salariés, tous établissements
+    confondus,
+
+<!-- -->
+
+-   les employeurs de salariés intermittents et de travailleurs à
+    domicile, si, en plus de la condition d'un effectif de 20 salariés,
+    le montant annuel total des salaires est au moins égal à 180 fois le
+    Smic mensuel en métropole, soit 260 168,40 € au 1er janvier 2014 (ou
+    780 fois le Smic dans les départements d'outre-mer, soit 1 127
+    396,40 €),
+
+<!-- -->
+
+-   les employeurs agricoles à partir de 50 salariés.
+
+Pour calculer l'effectif au 31 décembre, déterminé en nombre mensuel
+moyen de salariés pour l'année civile écoulée, chaque salarié est pris
+en compte :
+
+-   pour 1 unité quand il travaille à temps complet ou est représentant
+    de commerce à carte multiples,
+
+<!-- -->
+
+-   pour 1 unité quand il est intermittent ou travailleur à domicile,
+
+<!-- -->
+
+-   au prorata du temps de travail fixé dans le contrat de travail par
+    rapport au temps normal de travail pour le salarié à temps partiel.
+
 ### Calcul de la participation due
 
 L'employeur soumis à l'obligation de participation doit consacrer au
