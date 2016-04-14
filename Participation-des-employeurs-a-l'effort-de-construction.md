@@ -1,3 +1,11 @@
+La participation des employeurs à l'effort de construction (PEEC),
+appelé également dispositif du 1 % logement , est un impôt versé par les
+employeurs sous forme d'investissements directs en faveur du logement
+des salariés. Cette obligation de financement s'applique quels que
+soient l'activité exercée ou la forme juridique de l'entreprise, le
+régime d'imposition du bénéfice et les résultats de l'exploitation. La
+PEEC figure sur le bulletin de paie des salariés.
+
 Valeurs
 -------
 
