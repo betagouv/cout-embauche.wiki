@@ -26,3 +26,5 @@ Références
 </references>
 Incertitudes
 ------------
+
+<Category:Paie> <Category:Cotisation>
