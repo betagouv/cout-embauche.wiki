@@ -1,0 +1,55 @@
+La contribution au remboursement de la dette sociale (CRDS) est prélevée
+sur les revenus d'activité et de remplacement (indemnités de chômage,
+pensions de retraite, etc.). Le taux est différent selon les revenus
+concernés. Les personnes dont les revenus sont inférieurs à certaines
+limites bénéficient d'un taux réduit.
+
+Valeurs
+-------
+
+Mode de calcul
+--------------
+
+La CRDS est due par tous vos salariés remplissant les deux conditions
+suivantes :
+
+-   Etre fiscalement domicilié en France.
+-   Etre à la charge d’un régime français d’assurance
+    maladie obligatoire.
+
+### Revenus concernés
+
+La CSG et la CRDS sont calculées notamment sur le montant brut des
+revenus suivants :
+
+-   Salaires
+-   Primes et indemnités diverses
+-   Avantages en nature ou en espèces (si la rémunération est
+    exclusivement constituée d'avantages en nature, elle est exonérée de
+    CSG et de CRDS)
+
+  Nature des revenus   Taux CRDS   Assiette |----   Revenus d'activité salariée   0,5%   98,25 % du revenu brut si le montant ne dépasse pas 152 160 € et 100 % au delà |----   Accessoires du salaire (par exemple sommes allouées au titre de l'intéressement)   0,5%   100 % du revenu brut |----
+  -------------------- ----------- ---------------- ----------------------------- ------ -------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------- ------ ----------------------------
+
+### Exonérations :
+
+Les sommes suivantes sont exonérées de CSG et de CRDS :
+
+-   Rémunération d'un apprenti
+-   Rémunération du stagiaire [sous
+    conditions](http://www.urssaf.fr/employeurs/dossiers_reglementaires/dossiers_reglementaires/stages_en_milieu_professionnel_02.html)
+
+Sources de données
+------------------
+
+Présentation
+------------
+
+Références
+----------
+
+<references/>
+Incertitudes
+------------
+
+<Category:Cotisation>
