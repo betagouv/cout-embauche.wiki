@@ -16,7 +16,7 @@ règles du droit du travail[^1].
 Références
 ----------
 
-</references>
+<references/>
 Articles L1111-2, L1111-3, L1251-54 et L5522-16 du Code du travail.
 
 Incertitudes
