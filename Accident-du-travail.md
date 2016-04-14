@@ -83,15 +83,16 @@ Présentation
 Références
 ----------
 
-</references>
+<references/>
 Incertitudes
 ------------
 
 <Category:Cotisation>
 
-[^1]: <http://www.legifrance.gouv.fr/affichCodeArticle.do;jsessionid=998819076BC528ADAB4A4CF34A95B551.tpdjo02v_2?idArticle=LEGIARTI000022446580&cidTexte=LEGITEXT000006073189&dateTexte=20141014>
+[^1]: [Article D242-6-2 du Code de la sécurité
+    sociale](http://www.legifrance.gouv.fr/affichCodeArticle.do;jsessionid=998819076BC528ADAB4A4CF34A95B551.tpdjo02v_2?idArticle=LEGIARTI000022446580&cidTexte=LEGITEXT000006073189&dateTexte=20141014)
 
-[^2]: <http://www.legifrance.gouv.fr/affichCodeArticle.do;jsessionid=998819076BC528ADAB4A4CF34A95B551.tpdjo02v_2?idArticle=LEGIARTI000006735892&cidTexte=LEGITEXT000006073189&dateTexte=20141014>
+[^2]: 
 
 [^3]: 
 
@@ -99,8 +100,10 @@ Incertitudes
 
 [^5]: 
 
-[^6]: <http://www.legifrance.gouv.fr/affichCodeArticle.do;jsessionid=998819076BC528ADAB4A4CF34A95B551.tpdjo02v_2?idArticle=LEGIARTI000022446523&cidTexte=LEGITEXT000006073189&dateTexte=20141014>
+[^6]: [Article D242-6-13 du Code de la sécurité
+    sociale](http://www.legifrance.gouv.fr/affichCodeArticle.do;jsessionid=998819076BC528ADAB4A4CF34A95B551.tpdjo02v_2?idArticle=LEGIARTI000022446523&cidTexte=LEGITEXT000006073189&dateTexte=20141014)
 
-[^7]: <http://www.ameli.fr/employeurs/vos-cotisations/le-calcul-des-taux/les-differents-modes-de-tarification.php>
+[^7]: [Ameli](http://www.ameli.fr/employeurs/vos-cotisations/le-calcul-des-taux/les-differents-modes-de-tarification.php)
 
-[^8]: <http://www.legifrance.gouv.fr/affichCodeArticle.do;jsessionid=998819076BC528ADAB4A4CF34A95B551.tpdjo02v_2?idArticle=LEGIARTI000023796206&cidTexte=LEGITEXT000006073189&dateTexte=20141014>
+[^8]: [Article D242-6-3 du Code de la sécurité
+    sociale](http://www.legifrance.gouv.fr/affichCodeArticle.do;jsessionid=998819076BC528ADAB4A4CF34A95B551.tpdjo02v_2?idArticle=LEGIARTI000023796206&cidTexte=LEGITEXT000006073189&dateTexte=20141014)
