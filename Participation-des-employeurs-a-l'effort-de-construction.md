@@ -6,6 +6,8 @@ Pourcentage.
 Mode de calcul
 --------------
 
+### Calcul de la participation due
+
 L'employeur soumis à l'obligation de participation doit consacrer au
 minimum une quote-part de 0,45 % des rémunérations versées l'année N-1
 sous la forme d'investissements en faveur de la construction de
@@ -42,6 +44,14 @@ d'un dispositif de lissage sur 6 ans :
         la 4e année,
     -   puis de 50 % lors de la 5e année
     -   et de 75 % lors de la 6e année.
+
+### Cotisation en cas d'investissement insuffisant
+
+Si les investissements directs en faveur de la construction effectués
+par l'employeur sont inférieurs à la limite de 0,45 %, l'employeur doit
+verser, au service des impôts des entreprises (SIE) dont il relève, une
+cotisation forfaitaire de 2 %, calculée elle aussi sur le total des
+rémunérations de l'année précédente.
 
 Sources de données
 ------------------
