@@ -11,8 +11,9 @@ Mode de calcul
 
 ### Trois modes de calcul
 
-Disjonction selon la \[taille de l'entreprise\][^1], l'activité[^2] et
-le télétravail[^3].
+Disjonction selon la [taille de
+l'entreprise](Taille_d'entreprise "wikilink")[^1], l'activité[^2] et le
+télétravail[^3].
 
 1.  Tarification collective pour les entreprises de moins de 20
     salariés, dépend de l'activité exercée, fixée chaque année
