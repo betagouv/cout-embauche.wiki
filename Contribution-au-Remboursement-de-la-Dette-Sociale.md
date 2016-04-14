@@ -7,6 +7,8 @@ limites bénéficient d'un taux réduit.
 Valeurs
 -------
 
+Pourcentage.
+
 Mode de calcul
 --------------
 
