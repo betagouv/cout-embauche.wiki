@@ -87,6 +87,8 @@ Références
 Incertitudes
 ------------
 
+<Category:Paie> <Category:Cotisation>
+
 [^1]: <http://www.legifrance.gouv.fr/affichCodeArticle.do;jsessionid=998819076BC528ADAB4A4CF34A95B551.tpdjo02v_2?idArticle=LEGIARTI000022446580&cidTexte=LEGITEXT000006073189&dateTexte=20141014>
 
 [^2]: <http://www.legifrance.gouv.fr/affichCodeArticle.do;jsessionid=998819076BC528ADAB4A4CF34A95B551.tpdjo02v_2?idArticle=LEGIARTI000006735892&cidTexte=LEGITEXT000006073189&dateTexte=20141014>
