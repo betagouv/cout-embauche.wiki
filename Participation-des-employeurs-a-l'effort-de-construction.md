@@ -1,6 +1,8 @@
 Valeurs
 -------
 
+Pourcentage.
+
 Mode de calcul
 --------------
 
