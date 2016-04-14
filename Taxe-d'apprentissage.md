@@ -25,4 +25,4 @@ Références
 Incertitudes
 ------------
 
-<Category:Paie> <Category:Cotisation>
+<Category:Cotisation>
