@@ -42,6 +42,10 @@ Les sommes suivantes sont exonérées de CSG et de CRDS :
 Sources de données
 ------------------
 
+<http://vosdroits.service-public.fr/particuliers/F2971.xhtml>
+
+<http://www.urssaf.fr/profil/employeurs/entreprises_de_travail_temporaire/vos_salaries_-_vos_cotisations/base_de_calcul_11.html>
+
 Présentation
 ------------
 
