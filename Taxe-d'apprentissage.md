@@ -21,7 +21,7 @@ Présentation
 Références
 ----------
 
-</references>
+<references/>
 Incertitudes
 ------------
 
