@@ -13,12 +13,6 @@ tous établissements confondus, en fonction de la moyenne au cours de
 l’année civile des effectifs déterminés chaque mois en fonction des
 règles du droit du travail[^1].
 
-Références
-----------
-
-<references/>
-Articles L1111-2, L1111-3, L1251-54 et L5522-16 du Code du travail.
-
 Incertitudes
 ------------
 
@@ -42,9 +36,16 @@ Ne faut-il donc pas compter les deux séparément ?
 
 Ne faut-il donc pas compter séparément les télétravailleurs ?
 
+Références
+----------
+
+<references/>
+Articles L1111-2, L1111-3, L1251-54 et L5522-16 du Code du travail.
+
 [Category:Caractéristique](Category:Caractéristique "wikilink")
 
 [^1]: [Règles de décompte des salariés (Ministère du
     travail)](http://travail-emploi.gouv.fr/informations-pratiques,89/les-fiches-pratiques-du-droit-du,91/embauche,108/les-regles-de-decompte-des,4242.html)
 
-[^2]: <http://www.legifrance.gouv.fr/affichCodeArticle.do;jsessionid=998819076BC528ADAB4A4CF34A95B551.tpdjo02v_2?idArticle=LEGIARTI000006735892&cidTexte=LEGITEXT000006073189&dateTexte=20141014>
+[^2]: [Article D242-6-14 du Code de la sécurité
+    sociale](http://www.legifrance.gouv.fr/affichCodeArticle.do;jsessionid=998819076BC528ADAB4A4CF34A95B551.tpdjo02v_2?idArticle=LEGIARTI000006735892&cidTexte=LEGITEXT000006073189&dateTexte=20141014)
