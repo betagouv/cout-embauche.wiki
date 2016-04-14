@@ -29,8 +29,10 @@ La CSG est calculée notamment sur le montant brut des revenus suivants :
     exclusivement constituée d'avantages en nature, elle est exonérée
     de CSG)
 
-  Nature des revenus   Taux Global CSG   Assiette |----   Revenus d'activité salariée   7,5%   98,25 % du revenu brut si le montant ne dépasse pas 152 160 € et 100 % au delà |----   Accessoires du salaire (par exemple sommes allouées au titre de l'intéressement)   7,5%   100 % du revenu brut |----
-  -------------------- ----------------- ---------------- ----------------------------- ------ -------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------- ------ ----------------------------
+### Taux et déductibilité de la CSG
+
+  Nature des revenus   Taux Global CSG   Taux CSG déductible de l'impôt sur le revenu   Assiette |----   Revenus d'activité salariée   7,5%   5,1%   98,25 % du revenu brut si le montant ne dépasse pas 152 160 € et 100 % au delà |----   Accessoires du salaire (par exemple sommes allouées au titre de l'intéressement)   7,5%   5,1%   100 % du revenu brut |----
+  -------------------- ----------------- ---------------------------------------------- ---------------- ----------------------------- ------ ------ -------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------- ------ ------ ----------------------------
 
 ### Exonérations :
 
