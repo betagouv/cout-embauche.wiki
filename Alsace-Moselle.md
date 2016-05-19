@@ -7,3 +7,13 @@ Taux différent pour le régime agricole ?
 #### Bénéficiaires : 
 Salariés privé dont l'entreprise a enregistré son siège social dans les départements 57, 67 et 68, même si leur lieu de travail est situé dans un autre département français, ou dont l'établissement est dans un de ces départements.
 Nous pouvons simplement poser cette question. Ou le déduire à partir du SIRE**N** ?
+
+
+### Apprentissage
+Le taux de la taxe d'apprentissage est de 0,68 % (ou 0,44 % en Alsace-Moselle) de la masse salariale.
+
+La taxe d'apprentissage comprend :
+
+- une part régionale de 51 % qui constitue la fraction régionale pour l'apprentissage (FRA),
+- un quota d'apprentissage de 26 % (49 % pour l'Alsace-Moselle) pour les centres de formations d'apprentis (CFA) et sections d'apprentissage (SA),
+- un hors quota (23 %) destiné aux dépenses de formation hors apprentissage.
