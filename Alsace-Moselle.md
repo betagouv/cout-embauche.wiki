@@ -20,3 +20,4 @@ La taxe d'apprentissage comprend :
 - un hors quota (23 %) destiné aux dépenses de formation hors apprentissage.
 
 https://www.service-public.fr/professionnels-entreprises/vosdroits/F22574
+http://www.juritravail.com/chiffres-et-indices/taux-cotisations-salariales-securite-sociale-cadres-non-cadres.html
