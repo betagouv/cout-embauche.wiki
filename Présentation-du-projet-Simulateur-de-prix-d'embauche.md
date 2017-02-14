@@ -1,0 +1,13 @@
+Le simulateur est un module Web de calcul simple du prix d'une embauche intégré sur une trentaine de sites publics et privés. 
+
+Il est constitué de 2 briques : 
+
+- le serveur de calcul, OpenFisca, en python. 
+Il dispose d'un [site de présentation](http://openfisca.fr), [le code](https://github.com/openfisca/openfisca-france) est sur github, une [documentation](http://doc.openfisca.fr/)
+
+- le module Web, une interface au calculateur codée en Javascript. 
+Le code est [ici](https://github.com/sgmap/cout-embauche), il possède une [documentation d'architecture générale](https://github.com/sgmap/cout-embauche/blob/master/README.md), un wiki (où vous êtes actuellement) expliquant notamment certains sujet complexes du calcul, une [base tickets](https://github.com/sgmap/cout-embauche/issues) représentant les anomalies ou évolutions envisagées, un [historique](https://github.com/sgmap/cout-embauche/releases) détaillé des versions du projet.
+
+Le site de présentation du projet, destiné principalement aux intégrateurs et potentiels contributeurs : http://embauche.beta.gouv.fr
+
+Une démonstration du simulateur qui représente aujourd'hui presque la moitié du trafic

@@ -1,1 +1,0 @@
-Ce wiki contient un certain nombre de développements sur des points précis relatifs au simulateur de coût d'embauche.  Naviguez grâce à la barre latérale !
