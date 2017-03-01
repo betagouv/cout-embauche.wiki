@@ -15,3 +15,6 @@ L'installation du simulateur sur un serveur se fait très simplement (de façon 
 Le site de présentation du projet, destiné principalement aux intégrateurs et potentiels contributeurs : http://embauche.beta.gouv.fr
 
 Une démonstration du simulateur qui représente aujourd'hui presque la moitié du trafic http://embauche.beta.gouv.fr/simulateur
+
+
+Ressource intéressante : [rapport de la cour des comptes sur les prélèvements obligatoires des entreprises](https://www.ccomptes.fr/Publications/Publications/Simplifier-la-collecte-des-prelevements-verses-par-les-entreprises) [PDF](https://www.ccomptes.fr/content/download/93513/2178010/version/1/file/20160720-rapport-collecte-prelevements-entreprises.pdf). Voir notamment l'annexe qui liste les 233 prélèvements identifiés. 
