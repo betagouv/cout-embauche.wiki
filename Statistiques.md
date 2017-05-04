@@ -8,4 +8,5 @@
 
 ### Satisfaction
 
-86% des utilisateurs du simulateur avancé sont satisfaits ( :-) ), 14% sont perplexes ou insatisfaits ( :-| ).
+- 86% des utilisateurs du simulateur avancé sont satisfaits `:-)`
+- 14% sont perplexes ou insatisfaits `:-|`.
