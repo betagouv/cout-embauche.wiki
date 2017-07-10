@@ -7,6 +7,6 @@
 | Nombre de visiteurs uniques | - | 4 403 | 9051 | 36 866 | 32 443 | 31 481 | 34 859 | 43 301 | 37981 | 43632 |
 
 ### Satisfaction
-
+En avril 2017, 
 - 86% des utilisateurs du simulateur avancé sont satisfaits `:-)`
 - 14% sont perplexes ou insatisfaits `:-|`.
