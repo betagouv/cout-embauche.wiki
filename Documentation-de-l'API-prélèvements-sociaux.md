@@ -1,6 +1,14 @@
 API prélèvements sociaux
 ===================
 
+**Attention :warning: ** 
+
+Un bug :bug: fait que **les calculs du coût d'embauche en décembre, ou en janvier** selon la méthode de recouvrement des allègements de cotisation **sont faux**. Cette API étant mensuelle uniquement, il faut faire la simulation le mois précédent. Plus d'informations [ici](https://github.com/openfisca/openfisca-france/issues/844).
+
+Nous travaillons actuellement sur [la prochaine version du simulateur d'embauche](https://github.com/sgmap/syso) qui corrige cet erreur, et dont le moteur de calcul construit en JavaScript pourra être intégré directement dans une appli Web ou derrière un API NodeJs. 
+
+----------------------------
+
 [OpenFisca](http://www.openfisca.fr/) est un logiciel de simulation du système socio-fiscal français. C'est un projet *libre*,  aujourd'hui développé principalement par [Etalab](http://etalab.gouv.fr/), l'[IPP](http://ipp.eu/) et le l'[incubateur](https://beta.gouv.fr) de services numériques de l’État.
 
 Particulièrement, le moteur permet de calculer les prélèvements sociaux sur les revenus d'activité (et les aides qui les réduisent) qui doivent être aujourd'hui payées par un employeur quand il verse un salaire. C'est à quelques différences près (dans les deux sens) ce qui constitue la fiche de paie.
